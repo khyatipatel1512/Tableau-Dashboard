@@ -1,0 +1,1658 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20243.24.1010.1014                               -->
+<workbook original-version='18.1' source-build='2024.3.0 (20243.24.1010.1014)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='german_credit_data' inline='true' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='german_credit_data' name='textscan.07kuri81et5lde10a83se1vi41a4'>
+            <connection class='textscan' directory='C:/Users/user/Downloads' filename='german_credit_data.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.07kuri81et5lde10a83se1vi41a4' name='german_credit_data.csv' table='[german_credit_data#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='F1' ordinal='0' />
+            <column datatype='integer' name='Age' ordinal='1' />
+            <column datatype='string' name='Sex' ordinal='2' />
+            <column datatype='integer' name='Job' ordinal='3' />
+            <column datatype='string' name='Housing' ordinal='4' />
+            <column datatype='string' name='Saving accounts' ordinal='5' />
+            <column datatype='string' name='Checking account' ordinal='6' />
+            <column datatype='integer' name='Credit amount' ordinal='7' />
+            <column datatype='integer' name='Duration' ordinal='8' />
+            <column datatype='string' name='Purpose' ordinal='9' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[F1]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>F1</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Age]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>Age</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sex</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Sex]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>Sex</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Job</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Job]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>Job</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Housing</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Housing]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>Housing</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Saving accounts</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Saving accounts]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>Saving accounts</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Checking account</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Checking account]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>Checking account</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Credit amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Credit amount]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>Credit amount</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Duration</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Duration]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>Duration</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Purpose</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Purpose]</local-name>
+            <parent-name>[german_credit_data.csv]</parent-name>
+            <remote-alias>Purpose</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='None' caption='Age (bin)' datatype='integer' name='[Age (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='1' formula='[Age]' peg='0' size='10' />
+      </column>
+      <column datatype='integer' name='[Age]' role='measure' type='quantitative' />
+      <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Purpose]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+      <column caption='german_credit_data.csv' datatype='table' name='[__tableau_internal_object_id__].[german_credit_data.csv_59849A9B55364C989497C171D08DAF93]' role='measure' type='quantitative' />
+      <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Purpose]' derivation='None' name='[none:Purpose:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Sex]' derivation='None' name='[none:Sex:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/user/AppData/Local/Temp/TableauTemp/#TableauTemp_053ib1p1hd31a010l9t58104kxdg.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/24/2024 02:26:30 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>F1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[F1]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>F1</remote-alias>
+              <ordinal>0</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1000</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Age</remote-alias>
+              <ordinal>1</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>53</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sex</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Sex]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sex</remote-alias>
+              <ordinal>2</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Job</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Job]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Job</remote-alias>
+              <ordinal>3</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Housing</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Housing]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Housing</remote-alias>
+              <ordinal>4</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Saving accounts</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Saving accounts]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Saving accounts</remote-alias>
+              <ordinal>5</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Checking account</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Checking account]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Checking account</remote-alias>
+              <ordinal>6</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Credit amount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Credit amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Credit amount</remote-alias>
+              <ordinal>7</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>921</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Duration</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Duration]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Duration</remote-alias>
+              <ordinal>8</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>33</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Purpose</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Purpose]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Purpose</remote-alias>
+              <ordinal>9</ordinal>
+              <family>german_credit_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Housing:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;free&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;rent&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;own&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Purpose:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;business&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;furniture/equipment&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;education&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;repairs&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;domestic appliances&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;radio/TV&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;car&quot;</bucket>
+            </map>
+            <map to='#ff9da7'>
+              <bucket>&quot;vacation/others&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Sex:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;female&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;male&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Canada&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='german_credit_data.csv' id='german_credit_data.csv_59849A9B55364C989497C171D08DAF93'>
+            <properties context=''>
+              <relation connection='textscan.07kuri81et5lde10a83se1vi41a4' name='german_credit_data.csv' table='[german_credit_data#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='F1' ordinal='0' />
+                  <column datatype='integer' name='Age' ordinal='1' />
+                  <column datatype='string' name='Sex' ordinal='2' />
+                  <column datatype='integer' name='Job' ordinal='3' />
+                  <column datatype='string' name='Housing' ordinal='4' />
+                  <column datatype='string' name='Saving accounts' ordinal='5' />
+                  <column datatype='string' name='Checking account' ordinal='6' />
+                  <column datatype='integer' name='Credit amount' ordinal='7' />
+                  <column datatype='integer' name='Duration' ordinal='8' />
+                  <column datatype='string' name='Purpose' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Age&amp;CrdtBar'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='german_credit_data' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jkfl4a1vvjgok1g2dvsu11qkglz'>
+            <column datatype='integer' name='[Age]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Credit amount]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+            <column-instance column='[Age]' derivation='Count' name='[cnt:Age:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sex]' derivation='None' name='[none:Sex:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Credit amount]' derivation='Sum' name='[sum:Credit amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:Housing:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:Sex:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]</column>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' value='136' />
+            <format attr='text-format' field='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' value='c&quot;$&quot;#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' />
+              <text column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[cnt:Age:qk]' />
+              <text column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]</rows>
+        <cols>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]</cols>
+      </table>
+      <simple-id uuid='{1D00F71E-3E21-4C33-A6D1-090D8B9771E0}' />
+    </worksheet>
+    <worksheet name='KPI1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='german_credit_data' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jkfl4a1vvjgok1g2dvsu11qkglz'>
+            <column datatype='integer' name='[Credit amount]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+            <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Credit amount]' derivation='Sum' name='[sum:Credit amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:Housing:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='320' />
+            <format attr='height' value='138' />
+            <format attr='text-format' field='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' value='c&quot;$&quot;#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='16'><![CDATA[<[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontsize='16'>Total Credit amount</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{4222AA79-B18C-455E-B194-80CBC3D1B748}' />
+    </worksheet>
+    <worksheet name='KPI2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='german_credit_data' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jkfl4a1vvjgok1g2dvsu11qkglz'>
+            <column datatype='integer' name='[Duration]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+            <column-instance column='[Duration]' derivation='Avg' name='[avg:Duration:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:Housing:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[avg:Duration:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='16'><![CDATA[<[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[avg:Duration:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontsize='16'>Average duration</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{4BDCA8EF-00C1-4129-A598-7CE4DD81E230}' />
+    </worksheet>
+    <worksheet name='KPI3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='german_credit_data' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jkfl4a1vvjgok1g2dvsu11qkglz'>
+            <column datatype='integer' name='[Age]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+            <column-instance column='[Age]' derivation='Avg' name='[avg:Age:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:Housing:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[avg:Age:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='16'><![CDATA[<[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[avg:Age:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontsize='16'>Average age</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9924ACBE-5B1E-4670-A755-18661BA8671A}' />
+    </worksheet>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Age&amp;Creditspent</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='german_credit_data' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jkfl4a1vvjgok1g2dvsu11qkglz'>
+            <column datatype='integer' name='[Credit amount]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+            <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sex]' derivation='None' name='[none:Sex:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Credit amount]' derivation='Sum' name='[sum:Credit amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:Housing:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:Sex:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]</column>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='629' />
+            <format attr='height' value='361' />
+            <format attr='text-format' field='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' value='c&quot;$&quot;#,##0,,.00M;&quot;$&quot;-#,##0,,.00M' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' />
+              <text column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' />
+              <text column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+        <mark-labels>
+          <mark-label id='0'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]</field>
+                  <field>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;male&quot;</value>
+                <value>2379148</value>
+              </tuple>
+            </tuple-reference>
+            <label-position x='42' y='-5' />
+          </mark-label>
+          <mark-label id='1'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]</field>
+                  <field>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;female&quot;</value>
+                <value>892110</value>
+              </tuple>
+            </tuple-reference>
+            <label-position x='-44' y='-30' />
+          </mark-label>
+        </mark-labels>
+      </table>
+      <simple-id uuid='{87D94030-756B-4569-BD2E-28B2A1218A0B}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='german_credit_data' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jkfl4a1vvjgok1g2dvsu11qkglz'>
+            <column aggregation='None' caption='Age (bin)' datatype='integer' name='[Age (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='1' formula='[Age]' peg='0' size='10' />
+            </column>
+            <column datatype='integer' name='[Age]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Credit amount]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+            <column-instance column='[Age (bin)]' derivation='None' name='[none:Age (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sex]' derivation='None' name='[none:Sex:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Credit amount]' derivation='Sum' name='[sum:Credit amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:Housing:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' filter-group='3'>
+            <groupfilter function='level-members' level='[none:Sex:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]</column>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Age (bin):ok]' />
+              <tooltip column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='false' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#ffbe7d' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]</rows>
+        <cols>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Age (bin):ok]</cols>
+        <show-full-range>
+          <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[Age (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{F56229F3-E8AF-4AF2-BAD7-E2030B37904B}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='german_credit_data' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jkfl4a1vvjgok1g2dvsu11qkglz'>
+            <column datatype='integer' name='[Credit amount]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Purpose]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+            <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Purpose]' derivation='None' name='[none:Purpose:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sex]' derivation='None' name='[none:Sex:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Credit amount]' derivation='Sum' name='[sum:Credit amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:Housing:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Purpose:nk]' direction='DESC' using='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' />
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Sex:nk]' member='&quot;female&quot;' />
+              <groupfilter function='member' level='[none:Sex:nk]' member='&quot;male&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]</column>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='height' field='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' value='15' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Purpose:nk]' value='53' />
+            <format attr='text-format' data-class='total' field='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]' value='c&quot;$&quot;#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Purpose:nk]' />
+              <text column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]</rows>
+        <cols>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]</cols>
+      </table>
+      <simple-id uuid='{57AE4DE3-749F-4B73-B8F5-05D389768D5B}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='german_credit_data' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jkfl4a1vvjgok1g2dvsu11qkglz'>
+            <column datatype='string' name='[Checking account]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Saving accounts]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+            <column-instance column='[Checking account]' derivation='CountD' name='[ctd:Checking account:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Saving accounts]' derivation='CountD' name='[ctd:Saving accounts:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Checking account]' derivation='None' name='[none:Checking account:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Saving accounts]' derivation='None' name='[none:Saving accounts:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sex]' derivation='None' name='[none:Sex:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' filter-group='4'>
+            <groupfilter function='level-members' level='[none:Housing:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Sex:nk]' member='&quot;female&quot;' />
+              <groupfilter function='member' level='[none:Sex:nk]' member='&quot;male&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]</column>
+            <column>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='width' field='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[ctd:Saving accounts:qk]' value='176' />
+            <format attr='width' field='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[ctd:Checking account:qk]' value='176' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' value='199' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[ctd:Saving accounts:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Checking account:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[ctd:Checking account:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Saving accounts:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[ctd:Saving accounts:qk] + [federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[ctd:Checking account:qk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{9FAD3522-C1D7-41FB-B6FD-AFDE5AB995BA}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='german_credit_data' name='federated.1jkfl4a1vvjgok1g2dvsu11qkglz' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1jkfl4a1vvjgok1g2dvsu11qkglz'>
+        <column datatype='string' name='[Housing]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Sex]' role='dimension' type='nominal' />
+        <column-instance column='[Housing]' derivation='None' name='[none:Housing:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Sex]' derivation='None' name='[none:Sex:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98028' id='12' param='horz' type-v2='layout-flow' w='99034' x='483' y='986'>
+            <zone h='98028' id='10' type-v2='layout-basic' w='89378' x='483' y='986'>
+              <zone h='14797' id='3' name='KPI1' show-title='false' w='32674' x='483' y='986'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='14797' id='5' name='KPI2' show-title='false' w='27014' x='33157' y='986'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='14797' id='6' name='KPI3' show-title='false' w='29690' x='60171' y='986'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='34155' id='7' name='Sheet 3' show-title='false' w='32674' x='483' y='15783'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='83231' id='8' name='Sheet 4' show-title='false' w='29690' x='60171' y='15783'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='83231' id='9' name='Age&amp;CrdtBar' w='27014' x='33157' y='15783'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='49076' id='14' name='Sheet 1' show-title='false' w='32674' x='483' y='49938'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='98028' id='11' is-fixed='true' param='vert' type-v2='layout-flow' w='9656' x='89861' y='986'>
+              <zone h='12947' id='16' name='Age&amp;CrdtBar' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' type-v2='filter' values='database' w='9656' x='89861' y='986'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='15783' id='17' name='Age&amp;CrdtBar' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' type-v2='filter' values='database' w='9656' x='89861' y='13933'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1650' minheight='1650' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98028' id='22' param='vert' type-v2='layout-flow' w='99034' x='483' y='986'>
+                <zone fixed-size='110' h='14797' id='3' is-fixed='true' name='KPI1' show-title='false' w='32674' x='483' y='986'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='110' h='14797' id='5' is-fixed='true' name='KPI2' show-title='false' w='27014' x='33157' y='986'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='110' h='14797' id='6' is-fixed='true' name='KPI3' show-title='false' w='29690' x='60171' y='986'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='266' h='34155' id='7' is-fixed='true' name='Sheet 3' show-title='false' w='32674' x='483' y='15783'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='12947' id='16' mode='checkdropdown' name='Age&amp;CrdtBar' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' type-v2='filter' values='database' w='9656' x='89861' y='986'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15783' id='17' mode='checkdropdown' name='Age&amp;CrdtBar' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Housing:nk]' type-v2='filter' values='database' w='9656' x='89861' y='13933'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='83231' id='9' is-fixed='true' name='Age&amp;CrdtBar' w='27014' x='33157' y='15783'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='83231' id='8' is-fixed='true' name='Sheet 4' show-title='false' w='29690' x='60171' y='15783'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49076' id='14' is-fixed='true' name='Sheet 1' show-title='false' w='32674' x='483' y='49938'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{7E1B5BF0-764B-4D4E-9087-EDECFD9A4C64}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F003A3C0-1EA9-4149-9C7B-C6F57F96CD52}' />
+    </window>
+    <window class='worksheet' name='Age&amp;CrdtBar'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Sex:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{61934916-33D9-4FF3-BF49-6F6C3F413FDE}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Age (bin):ok]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AF710DA1-80B3-43E9-AE96-95395551D295}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Purpose:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{EF93910D-B03B-45D4-A300-1C5D48A865B6}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Checking account:nk]' type='color' />
+            <card pane-specification-id='2' param='[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[none:Saving accounts:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{F9DD113B-5BF1-4102-A987-12CA9B26C57B}' />
+    </window>
+    <window class='worksheet' name='KPI1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{854036E1-7E0B-4FA9-BFC1-F2D157F4694F}' />
+    </window>
+    <window class='worksheet' name='KPI2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1AB298C6-52F7-49E4-B6EB-0DD0DAAD42B0}' />
+    </window>
+    <window class='worksheet' name='KPI3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3FF69635-3D72-4514-A459-A5207F937043}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Age&amp;CrdtBar'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI1'>
+          <zoom type='fit-width' />
+          <selection-collection>
+            <tuple-selection>
+              <tuple-reference>
+                <tuple-descriptor>
+                  <pane-descriptor>
+                    <x-fields />
+                    <y-fields />
+                  </pane-descriptor>
+                  <columns>
+                    <field>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[avg:Age:qk]</field>
+                    <field>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[avg:Duration:qk]</field>
+                    <field>[federated.1jkfl4a1vvjgok1g2dvsu11qkglz].[sum:Credit amount:qk]</field>
+                  </columns>
+                </tuple-descriptor>
+                <tuple>
+                  <value>35.545999999999999</value>
+                  <value>20.902999999999999</value>
+                  <value>3271258</value>
+                </tuple>
+              </tuple-reference>
+            </tuple-selection>
+          </selection-collection>
+        </viewpoint>
+        <viewpoint name='KPI2' />
+        <viewpoint name='KPI3' />
+        <viewpoint name='Sheet 1' />
+        <viewpoint name='Sheet 3'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 4'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='11' />
+      <simple-id uuid='{C82A7A77-9F48-48CA-9BB4-F0759DCF4F44}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
